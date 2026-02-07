@@ -1,0 +1,13 @@
+{
+  "frontend/src/index.css": "Global styles with OKLCH color system defining an emerald/teal water theme for light and dark modes, avoiding blue+purple palette.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom colors, fonts, shadows, and animations for the water utility brand.",
+  "frontend/src/App.tsx": "Main application component that composes all marketing sections (Hero, Pricing, Franchise, Credibility, Location/Contact) with Header and Footer.",
+  "frontend/src/components/marketing/Header.tsx": "Sticky header with logo, brand name, and responsive navigation with smooth scrolling to page sections.",
+  "frontend/src/components/marketing/HeroSection.tsx": "Hero section displaying the main banner image, brand messaging, and primary CTAs with decorative elements.",
+  "frontend/src/components/marketing/PricesSection.tsx": "Pricing section displaying the three water dispensing tiers (Rs 1=1L, Rs 5=10L, Rs 10=20L) in emphasized card layout.",
+  "frontend/src/components/marketing/FranchiseSection.tsx": "Franchise and vending model section explaining business opportunities with feature cards and detailed description.",
+  "frontend/src/components/marketing/CredibilitySection.tsx": "Credibility section highlighting MCD trade licence and support from MLA Surya Prakash Khatri.",
+  "frontend/src/components/marketing/LocationContactSection.tsx": "Location and contact section with Mukherjee Nagar Delhi address and clickable phone links (9518231147, 8685998181).",
+  "frontend/src/components/marketing/Footer.tsx": "Footer component with copyright, caffeine.ai attribution, and brand information.",
+  "frontend/src/hooks/useQueries.ts": "Empty queries file as backend has no methods; all content is static in components."
+}

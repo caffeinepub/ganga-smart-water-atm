@@ -1,0 +1,140 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-responsive-marketing-website-with-clear-sections-for-1-brand-hero-2-water-dispensing-prices-3-franchise-vending-model-4-location-and-5-contact-details-for-ganga-smart-water-atm-managed-by-sangwan-global-traders",
+      "featureTitle": "Create a responsive marketing website with clear sections for: (1) brand/hero, (2) water dispensing prices, (3) franchise & vending model, (4) location, and (5) contact details for Ganga Smart Water ATM managed by Sangwan Global Traders.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/marketing/Footer.tsx",
+        "frontend/src/components/marketing/Header.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-water-dispensing-prices-section-that-displays-the-exact-pricing-tiers-in-english-rs-1-1-l-rs-5-10-l-rs-10-20-l",
+      "featureTitle": "Add a Water Dispensing Prices section that displays the exact pricing tiers in English: Rs 1 = 1 L, Rs 5 = 10 L, Rs 10 = 20 L.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/marketing/PricesSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-franchise-vending-model-section-describing-that-the-business-operates-on-a-franchise-and-vending-model-english-text",
+      "featureTitle": "Add a Franchise & Vending Model section describing that the business operates on a franchise and vending model (English text).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/marketing/FranchiseSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-location-contact-section-containing-the-exact-location-text-mukherjee-nagar-delhi-and-both-contact-numbers-9518231147-and-8685998181-make-phone-numbers-clickable-tel-links",
+      "featureTitle": "Add a Location & Contact section containing the exact location text \"Mukherjee Nagar, Delhi\" and both contact numbers \"9518231147\" and \"8685998181\"; make phone numbers clickable (tel: links).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/marketing/LocationContactSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-credibility-compliance-section-that-mentions-support-help-from-local-mla-surya-prakash-khatri-and-that-there-is-an-mcd-trade-licence-english-text-preserving-the-provided-names",
+      "featureTitle": "Add a Credibility / Compliance section that mentions support/help from local MLA Surya Prakash Khatri and that there is an MCD trade licence (English text, preserving the provided names).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/marketing/CredibilitySection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-consistent-distinctive-visual-theme-across-the-website-color-palette-typography-spacing-and-component-styling-appropriate-for-a-clean-water-utility-brand-do-not-use-a-blue-purple-palette",
+      "featureTitle": "Apply a consistent, distinctive visual theme across the website (color palette, typography, spacing, and component styling) appropriate for a clean water/utility brand; do not use a blue+purple palette.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-the-required-generated-images-to-the-app-as-static-assets-under-frontend-public-assets-generated-and-use-them-in-the-ui-e-g-logo-in-header-and-hero-image-in-the-hero-section",
+      "featureTitle": "Add the required generated images to the app as static assets under frontend/public/assets/generated and use them in the UI (e.g., logo in header and hero image in the hero section).",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/marketing/Header.tsx",
+        "frontend/src/components/marketing/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

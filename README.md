@@ -1,2 +1,3 @@
-# ganga-smart-water-atm
-Exported from Caffeine project: Ganga Smart Water ATM
+## Ganga Smart Water ATM
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

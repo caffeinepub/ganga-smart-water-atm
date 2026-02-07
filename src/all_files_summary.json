@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no methods.",
+  "feature_evidence.json": "Feature evidence report mapping feature IDs to related frontend files and components.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing each frontend source file and its purpose.",
+  "frontend/index.css": "Defines Tailwind base layers and extensive OKLCH color variables for light and dark themes.",
+  "frontend/index.html": "Base HTML document mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Root React component rendering header, all marketing sections, and footer.",
+  "frontend/src/components/marketing/CredibilitySection.tsx": "Renders credibility section highlighting MCD licence and MLA Surya Prakash Khatri support.",
+  "frontend/src/components/marketing/Footer.tsx": "Footer displaying attribution, brand info, and company name.",
+  "frontend/src/components/marketing/FranchiseSection.tsx": "Describes franchise and vending model with feature cards and call-to-action.",
+  "frontend/src/components/marketing/Header.tsx": "Responsive header with logo and navigation buttons supporting smooth scrolling.",
+  "frontend/src/components/marketing/HeroSection.tsx": "A hero section component with marketing text, buttons to scroll to contact and pricing sections, and a featured image.",
+  "frontend/src/components/marketing/LocationContactSection.tsx": "Renders a location and contact section with address, hours, and clickable phone/email items.",
+  "frontend/src/components/marketing/PricesSection.tsx": "Displays tiered pricing cards for water dispensing, highlighting the most popular option.",
+  "frontend/src/hooks/useActor.ts": "Hook that creates and manages an authenticated or anonymous backend actor, refreshing dependent queries when identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides Internet Identity authentication context, handling login, stored identity loading, and status tracking.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file exporting nothing because the backend has no query methods.",
+  "frontend/src/index.css": "Tailwind base styles with custom CSS variables for a water‑themed color palette and dark mode settings.",
+  "frontend/src/main.tsx": "App entry point setting up React Query and Internet Identity providers before rendering the app.",
+  "frontend/tailwind.config.js": "Tailwind CSS config enabling dark mode, custom colors, typography, animations, and plugins for container queries and animations.",
+  "project_state.json": "Project metadata describing website goals, required features, image needs, and current project state for the Ganga Smart Water ATM site."
+}

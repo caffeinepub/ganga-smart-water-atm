@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.75rem;
+        /* Clean water theme - emerald/teal palette */
+        --background: 0.99 0.005 160;
+        --foreground: 0.20 0.015 160;
+        --card: 1 0 0;
+        --card-foreground: 0.20 0.015 160;
+        --popover: 1 0 0;
+        --popover-foreground: 0.20 0.015 160;
+        /* Primary: Rich emerald/teal */
+        --primary: 0.55 0.15 170;
+        --primary-foreground: 0.99 0.005 160;
+        /* Secondary: Soft aqua */
+        --secondary: 0.92 0.03 180;
+        --secondary-foreground: 0.25 0.02 170;
+        --muted: 0.95 0.01 160;
+        --muted-foreground: 0.50 0.01 160;
+        --accent: 0.88 0.08 175;
+        --accent-foreground: 0.25 0.02 170;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.99 0.005 160;
+        --border: 0.88 0.02 170;
+        --input: 0.88 0.02 170;
+        --ring: 0.55 0.15 170;
+        --chart-1: 0.55 0.15 170;
+        --chart-2: 0.65 0.12 200;
+        --chart-3: 0.45 0.18 150;
+        --chart-4: 0.70 0.10 190;
+        --chart-5: 0.60 0.14 160;
+    }
+
+    .dark {
+        --background: 0.15 0.015 170;
+        --foreground: 0.95 0.01 160;
+        --card: 0.20 0.02 170;
+        --card-foreground: 0.95 0.01 160;
+        --popover: 0.18 0.02 170;
+        --popover-foreground: 0.95 0.01 160;
+        --primary: 0.65 0.15 175;
+        --primary-foreground: 0.15 0.015 170;
+        --secondary: 0.25 0.03 175;
+        --secondary-foreground: 0.95 0.01 160;
+        --muted: 0.25 0.02 170;
+        --muted-foreground: 0.65 0.02 170;
+        --accent: 0.30 0.05 175;
+        --accent-foreground: 0.95 0.01 160;
+        --destructive: 0.60 0.20 25;
+        --destructive-foreground: 0.95 0.01 160;
+        --border: 0.30 0.03 175;
+        --input: 0.30 0.03 175;
+        --ring: 0.65 0.15 175;
+        --chart-1: 0.65 0.15 175;
+        --chart-2: 0.70 0.12 200;
+        --chart-3: 0.55 0.18 150;
+        --chart-4: 0.75 0.10 190;
+        --chart-5: 0.68 0.14 160;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+}

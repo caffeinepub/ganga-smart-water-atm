@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Website project for Ganga Smart Water ATM (managed by Sangwan Global Traders) including location/contact details, water dispensing pricing, and franchise/vending model information.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Minimal clean logo mark for \"Ganga Smart Water ATM\" (ganga-smart-water-logo.dim_512x512.png)\n- Wide hero banner illustration/photo-style graphic of a modern water dispensing ATM with clean hygiene/utility feel (ganga-smart-water-hero.dim_1600x900.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-marketing-website-with-clear-sections-for-1-brand-hero-2-water-dispensing-prices-3-franchise-vending-model-4-location-and-5-contact-details-for-ganga-smart-water-atm-managed-by-sangwan-global-traders",
+      "title": "Create a responsive marketing website with clear sections for: (1) brand/hero, (2) water dispensing prices, (3) franchise & vending model, (4) location, and (5) contact details for Ganga Smart Water ATM managed by Sangwan Global Traders.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-water-dispensing-prices-section-that-displays-the-exact-pricing-tiers-in-english-rs-1-1-l-rs-5-10-l-rs-10-20-l",
+      "title": "Add a Water Dispensing Prices section that displays the exact pricing tiers in English: Rs 1 = 1 L, Rs 5 = 10 L, Rs 10 = 20 L.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-franchise-vending-model-section-describing-that-the-business-operates-on-a-franchise-and-vending-model-english-text",
+      "title": "Add a Franchise & Vending Model section describing that the business operates on a franchise and vending model (English text).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-location-contact-section-containing-the-exact-location-text-mukherjee-nagar-delhi-and-both-contact-numbers-9518231147-and-8685998181-make-phone-numbers-clickable-tel-links",
+      "title": "Add a Location & Contact section containing the exact location text \"Mukherjee Nagar, Delhi\" and both contact numbers \"9518231147\" and \"8685998181\"; make phone numbers clickable (tel: links).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-credibility-compliance-section-that-mentions-support-help-from-local-mla-surya-prakash-khatri-and-that-there-is-an-mcd-trade-licence-english-text-preserving-the-provided-names",
+      "title": "Add a Credibility / Compliance section that mentions support/help from local MLA Surya Prakash Khatri and that there is an MCD trade licence (English text, preserving the provided names).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-consistent-distinctive-visual-theme-across-the-website-color-palette-typography-spacing-and-component-styling-appropriate-for-a-clean-water-utility-brand-do-not-use-a-blue-purple-palette",
+      "title": "Apply a consistent, distinctive visual theme across the website (color palette, typography, spacing, and component styling) appropriate for a clean water/utility brand; do not use a blue+purple palette.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-required-generated-images-to-the-app-as-static-assets-under-frontend-public-assets-generated-and-use-them-in-the-ui-e-g-logo-in-header-and-hero-image-in-the-hero-section",
+      "title": "Add the required generated images to the app as static assets under frontend/public/assets/generated and use them in the UI (e.g., logo in header and hero image in the hero section).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a marketing website for Ganga Smart Water ATM managed by Sangwan Global Traders, including location (Mukherjee Nagar, Delhi) and contact numbers (9518231147, 8685998181).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add water dispensing pricing details to the site: Rs 1 = 1 L, Rs 5 = 10 L, Rs 10 = 20 L.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Include franchise and vending model information/section on the website.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Add credibility/compliance section mentioning support/help via local MLA Surya Prakash Khatri and MCD trade licence (as provided).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Ganga Smart Water ATM",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

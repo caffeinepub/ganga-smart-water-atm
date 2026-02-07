@@ -1,0 +1,82 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-07T08:55:10.144Z",
+  "summary": "Most marketing sections requested in REQ-1/3/5 appear to be implemented as new React components and composed in App.tsx, with a consistent emerald/teal theme applied in frontend/src/index.css. However, the diff summary does not show the required generated image asset files being added under frontend/public/assets/generated, and the pricing display may not match the exact required tier strings. Location/contact compliance cannot be fully verified due to truncation of the contact component.",
+  "missing_requirements": [
+    {
+      "id": "REQ-7",
+      "requirement": "Add the required generated images to the app as static assets under frontend/public/assets/generated and use them in the UI.",
+      "reason": "UI components reference the required filenames, but the diff summary does not show the actual image files being added under frontend/public/assets/generated, which is required by the acceptance criteria.",
+      "evidence": [
+        "frontend/src/components/marketing/Header.tsx (references /assets/generated/ganga-smart-water-logo.dim_512x512.png)",
+        "frontend/src/components/marketing/HeroSection.tsx (references /assets/generated/ganga-smart-water-hero.dim_1600x900.png)"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "requirement": "Display the exact pricing tiers as: \"Rs 1 = 1 L\", \"Rs 5 = 10 L\", \"Rs 10 = 20 L\".",
+      "reason": "PricesSection splits the tier across separate fields/lines (e.g., \"Rs 1\" and \"= 1 L\"). From the diff summary alone, it does not demonstrate the exact strings appearing exactly as specified.",
+      "evidence": [
+        "frontend/src/components/marketing/PricesSection.tsx (amount: 'Rs 1' and separate render of \"= {tier.volume}\")"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "requirement": "Location & Contact section must include exact location text \"Mukherjee Nagar, Delhi\" and both phone numbers \"9518231147\" and \"8685998181\" as clickable tel: links, with no other phone numbers shown.",
+      "reason": "The location text and one tel: link (9518231147) are visible in the truncated excerpt, but the diff summary does not show the second required number (8685998181) nor confirm that no other phone numbers appear, due to truncation.",
+      "evidence": [
+        "frontend/src/components/marketing/LocationContactSection.tsx (shows \"Mukherjee Nagar, Delhi\" and href=\"tel:9518231147\"; remainder truncated)"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Internet Identity + React Query wiring (InternetIdentityProvider, useActor/useInternetIdentity hooks) for a static marketing site.",
+      "reason": "The BuildRequest does not ask for authentication, actor hooks, or React Query integration; it only constrains auth choices if introduced.",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useActor.ts",
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useQueries.ts"
+      ]
+    },
+    {
+      "description": "Footer attribution/link to caffeine.ai.",
+      "reason": "Not requested in the BuildRequest requirements or acceptance criteria.",
+      "evidence": [
+        "frontend/src/components/marketing/Footer.tsx"
+      ]
+    },
+    {
+      "description": "Added backend canister stub (actor {}).",
+      "reason": "No backend work is requested for a static marketing website; this addition is not part of the stated requirements.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/marketing/CredibilitySection.tsx",
+    "frontend/src/components/marketing/Footer.tsx",
+    "frontend/src/components/marketing/FranchiseSection.tsx",
+    "frontend/src/components/marketing/Header.tsx",
+    "frontend/src/components/marketing/HeroSection.tsx",
+    "frontend/src/components/marketing/LocationContactSection.tsx",
+    "frontend/src/components/marketing/PricesSection.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

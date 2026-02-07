@@ -1,0 +1,178 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Marketing website for Ganga Smart Water ATM (Sangwan Global Traders)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a responsive marketing website with distinct sections for hero/brand, pricing, franchise & vending model, location, and contact.",
+      "acceptanceCriteria": [
+        "The site renders as a single coherent website experience (single-page or multi-page is acceptable) and is usable on mobile and desktop.",
+        "The site includes distinct, labeled sections covering hero/brand, pricing, franchise & vending model, location, and contact."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the main single-page marketing layout and wire all required sections (Hero/Brand, Prices, Franchise & Vending Model, Credibility/Compliance, Location & Contact). Use shadcn-ui components (e.g., Card/Button/Separator) for consistent layout primitives; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/marketing/Header.tsx",
+          "operation": "create",
+          "description": "Add a responsive header with logo, brand name, and in-page navigation links to required sections (anchor links). Use shadcn-ui components for buttons/menus as appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/marketing/Section.tsx",
+          "operation": "create",
+          "description": "Create a reusable Section wrapper for consistent spacing, headings, and responsive container behavior across the page."
+        },
+        {
+          "path": "frontend/src/components/marketing/Footer.tsx",
+          "operation": "create",
+          "description": "Add a footer that repeats key contact/location details and provides a clean end-of-page structure (no extra phone numbers)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement a Water Dispensing Prices section that displays the exact pricing tiers and emphasizes scanability.",
+      "acceptanceCriteria": [
+        "The pricing tiers appear exactly as: \"Rs 1 = 1 L\", \"Rs 5 = 10 L\", \"Rs 10 = 20 L\".",
+        "Prices are visually emphasized and easy to scan (e.g., cards/table/list)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/PricesSection.tsx",
+          "operation": "create",
+          "description": "Create the Water Dispensing Prices section rendering exactly: \"Rs 1 = 1 L\", \"Rs 5 = 10 L\", \"Rs 10 = 20 L\" in emphasized, easy-to-scan UI. Use shadcn-ui Card (and typography utilities) for visual emphasis; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the PricesSection into the page flow and header navigation so users can reach it easily."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add a Franchise & Vending Model section describing the business model in English.",
+      "acceptanceCriteria": [
+        "A dedicated section exists titled similarly to \"Franchise & Vending Model\" and mentions both \"franchise\" and \"vending model\" in English."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/FranchiseSection.tsx",
+          "operation": "create",
+          "description": "Create a dedicated \"Franchise & Vending Model\" section with English text that explicitly includes the terms \"franchise\" and \"vending model\". Use shadcn-ui components (e.g., Card) if helpful for content blocks; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add FranchiseSection to the page and ensure it is reachable via the header's in-page navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add a Location & Contact section with exact location text and clickable tel: links for both numbers, with no other numbers shown.",
+      "acceptanceCriteria": [
+        "The page displays \"Mukherjee Nagar, Delhi\" in the location section.",
+        "Both numbers appear exactly and are clickable tel: links.",
+        "No other phone numbers are shown."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/LocationContactSection.tsx",
+          "operation": "create",
+          "description": "Create a Location & Contact section displaying the exact text \"Mukherjee Nagar, Delhi\" and exactly the phone numbers \"9518231147\" and \"8685998181\" as clickable tel: links (and ensure no additional phone numbers appear anywhere in the UI). Use shadcn-ui Button/Link styling patterns for consistent CTAs; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire LocationContactSection into the page and header navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add a Credibility / Compliance section mentioning support from local MLA Surya Prakash Khatri and that there is an MCD trade licence.",
+      "acceptanceCriteria": [
+        "A dedicated section exists (e.g., \"Credibility\" or \"Compliance\").",
+        "The section mentions \"Surya Prakash Khatri\" and \"MCD trade licence\" in English."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/CredibilitySection.tsx",
+          "operation": "create",
+          "description": "Create a dedicated Credibility/Compliance section with English copy that explicitly includes the exact name \"Surya Prakash Khatri\" and the phrase \"MCD trade licence\". Use shadcn-ui Card/Callout styling as appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add CredibilitySection to the page and ensure it is reachable via the header's in-page navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Apply a consistent, clean water/utility visual theme across the site without using a blue+purple palette.",
+      "acceptanceCriteria": [
+        "Typography, buttons, section headers, and spacing are consistent across the site.",
+        "Primary colors are not a blue+purple combination."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Create the global styles entry (Tailwind layers + CSS variables) to define a consistent clean utility/water theme (e.g., emerald/teal + neutral/sand accents) while explicitly avoiding a blue+purple primary palette; ensure typography and spacing foundations are consistent site-wide."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust theme extensions as needed to support the chosen non-blue+purple palette and consistent radii/shadows/typography tokens used across the marketing components."
+        },
+        {
+          "path": "frontend/src/components/marketing/Section.tsx",
+          "operation": "modify",
+          "description": "Ensure Section wrapper enforces consistent vertical rhythm, responsive padding, and headings styling across all sections."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Add required generated images as static assets and use them in the UI for logo and hero imagery.",
+      "acceptanceCriteria": [
+        "Generated images exist under frontend/public/assets/generated with the exact required filenames.",
+        "The logo image is visible in the site header or hero area.",
+        "The hero image is visible in the hero section without being served via the backend."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/ganga-smart-water-logo.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated logo asset at the exact path frontend/public/assets/generated/ganga-smart-water-logo.dim_512x512.png (static file, not served via backend)."
+        },
+        {
+          "path": "frontend/public/assets/generated/ganga-smart-water-hero.dim_1600x900.png",
+          "operation": "create",
+          "description": "Add the generated hero asset at the exact path frontend/public/assets/generated/ganga-smart-water-hero.dim_1600x900.png (static file, not served via backend)."
+        },
+        {
+          "path": "frontend/src/components/marketing/Header.tsx",
+          "operation": "modify",
+          "description": "Render the logo image from frontend/public/assets/generated/ganga-smart-water-logo.dim_512x512.png in the header/brand area. Use shadcn-ui styling primitives as needed; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/marketing/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create a hero section that displays frontend/public/assets/generated/ganga-smart-water-hero.dim_1600x900.png prominently alongside brand messaging and primary calls-to-action (e.g., contact). Use shadcn-ui Button/Card as appropriate; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire HeroSection into the top of the page and ensure header/logo placement remains visible on mobile and desktop."
+        }
+      ]
+    }
+  ]
+}
